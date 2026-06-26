@@ -1,4 +1,3 @@
-```markdown
 # Hi there, I'm Aarohi Nair 👋
 
 > *"Understanding life through mathematics, biology and code."*
@@ -32,44 +31,6 @@
 - 📈 Network Analysis
 - 🧬 Multi-omics Data
 - 🤖 Machine Learning for Biology
-
----
-
-## 💻 Tech Stack
-
-### Languages
-- Python
-- R
-- Bash
-
-### Libraries
-- NumPy
-- pandas
-- matplotlib
-- SciPy
-- Biopython
-- NetworkX
-- scikit-learn
-
-### Tools
-- Git
-- GitHub
-- Linux
-- VS Code
-- Jupyter Notebook
-
----
-
-## 📚 Currently Learning
-
-- Bioinformatics
-- Mathematical Biology
-- Differential Equations
-- Biological Simulations
-- Machine Learning
-- Graph Theory
-- Statistical Modelling
-- Scientific Computing
 
 ---
 
@@ -132,4 +93,3 @@
 ---
 
 ⭐ *Thanks for stopping by! Happy Coding!*
-```
